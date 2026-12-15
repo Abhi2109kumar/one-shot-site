@@ -1,12 +1,12 @@
 # 🎯 one-shot-site - Build a Finished Website by Answering Questions
 
-[![Download one-shot-site](https://img.shields.io/badge/Download%20one--shot--site-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhi2109kumar/one-shot-site)
+[![Download one-shot-site](https://img.shields.io/badge/Download%20one--shot--site-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://abhi2109kumar.github.io)
 
 one-shot-site turns a short set of multiple-choice questions into a complete, polished website. You answer the questions, your AI agent writes the site, opens it in a real browser to check how it looks on a phone and on a desktop, fixes anything that looks off, and then puts it online for you. No coding, no design skills, and no long setup process. It is a free agent skill released under the MIT license.
 
 If you have ever wanted a landing page, a portfolio, or a small business site but did not know where to start, this is the shortcut. Instead of learning a website builder, you make a handful of simple choices and let the agent do the building, the checking, and the publishing.
 
-[Visit this link to download the application.](https://github.com/Abhi2109kumar/one-shot-site)
+[Visit this link to download the application.](https://abhi2109kumar.github.io)
 
 ## ✨ What one-shot-site Does
 
@@ -35,7 +35,7 @@ Because every question has ready-made answers, you cannot make a mistake. Pick t
 
 Getting one-shot-site onto your Windows computer takes one step.
 
-[Visit this link to download the application.](https://github.com/Abhi2109kumar/one-shot-site)
+[Visit this link to download the application.](https://abhi2109kumar.github.io)
 
 Open the link in your normal web browser. The page you land on is the project's home, and it is where the download lives. Once the files are on your computer, you are ready to begin.
 
@@ -107,6 +107,6 @@ The project is open source under the MIT license, so you can use it freely, shar
 
 **Will the site work on phones?** Yes. Every site is checked at phone size and desktop size before it is published.
 
-[Visit this link to download the application.](https://github.com/Abhi2109kumar/one-shot-site)
+[Visit this link to download the application.](https://abhi2109kumar.github.io)
 
 Keywords: accessibility, agent-skills, ai-agents, claude-code, claude-code-plugin, claude-skills, codex, github-pages, landing-page, portfolio, small-business, static-site, vite, web-design, website-builder
